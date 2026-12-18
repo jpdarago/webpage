@@ -1,53 +1,238 @@
 <!doctype html>
+<!-- Generated from src/index.html and src/content.yaml. Edit the YAML for copy. -->
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-
-        <title>jpdarago.com</title>
-        <meta name="description" content="Website for jpdarago.com">
-        <meta name="author" content="Juan Pablo Darago">
-        <link rel="stylesheet" href="sakura.css" type="text/css">
-    </head>
-    <body>
-        <main>
-            <article class="page">
-                <h1> Welcome! </h1>
-                <section>
-                    <p> My name is Juan Pablo Darago, I am a software engineer. </p>
-                    <p> As of October 2025 I live in Buenos Aires, Argentina. </p>
-                </section>
-                <section>
-                    <picture>
-                        <source srcset="me.webp" type="image/webp" />
-                        <img src="me.jpg" loading="lazy" decoding="async" width="600" height="419" />
-                    </picture>
-                </section>
-                <h2> Links </h2>
-                <p>
-                    <ul>
-                        <li> <a href="https://github.com/jpdarago"> My GitHub </a> </li>
-                        <li> <a href="https://keybase.io/jpdarago"> Keybase.io Profile </a> </li>
-                    </ul>
-                </p>
-                <h2> <a href="key.gpg"> GPG key </a> </h2>
-                <pre>
------BEGIN PGP PUBLIC KEY BLOCK-----
-
-mDMESV+rKRYJKwYBBAHaRw8BAQdAeI2SgKaJ2QuILYUtiSPSSfg0kOyhk0ORB0n5
-OsDgpjy0Jkp1YW4gUGFibG8gRGFyYWdvIDxqcGRhcmFnb0BnbWFpbC5jb20+iH8E
-ExYIADEFAklfqykJEAY0B/lofrzSFiEEkkwhuAzZ0rqJGIZ3BjQH+Wh+vNICGwMC
-HgEDBQB4AAAZoQEA8YaYA/NMz8H9tJsHHwgk9OB57Be/6b59NTJtaUaG3FwA/Rt8
-aCJlu0IetQTp13jl6tlZI03rtO2/aOPxILJKmG0IuDgESV+rKRIKKwYBBAGXVQEF
-AQEHQOrpKqmhBFJMAIqaEpCwEc/TeUkmpXgzqSCUaPPknlVdAwEICYh8BBgWCAAu
-BQJJX6spCRAGNAf5aH680hYhBJJMIbgM2dK6iRiGdwY0B/lofrzSAhsMAwUAeAAA
-rygA/0AYxBByKQXpPv5rOS9Hcq38MjeyowvH7pQu69mDzJxcAPwOnybPwGp/pMCt
-2vc4thwhDXvHyUZOakaVNDgqvz7sAg==
-=Bsbc
------END PGP PUBLIC KEY BLOCK-----
-                </pre>
-            </article>
-        </main>
-    </body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Juan Pablo Darago · Software Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 57 57%27%3E%3Cpath fill=%27%23bf99ff%27 fill-rule=%27evenodd%27 transform=%27translate(0 13)%27 d=%27M20 3H30L18 27H0L4 19H12ZM34 3H57L49 19H35L31 27H21ZM39 10L37 14H43L45 10Z%27/%3E%3C/svg%3E" />
+    <meta
+      name="description"
+      content="Software engineer in Buenos Aires. Distributed systems, operating systems, and graphics projects by Juan Pablo Darago."
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="landscape.js"></script>
+    <script defer src="site.js"></script>
+    <script defer src="interests.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <path id="J" d="M48 0H69V62L55 76H13L0 63V42H21V55L25 59H44L48 55Z" />
+        <path id="U" d="M0 0H21V54L26 59H48L53 54V0H74V62L60 76H14L0 62Z" />
+        <path id="A" d="M0 76L27 0H57L84 76H62L57 61H27L22 76ZM32 45H52L42 15Z" />
+        <path id="N" d="M0 76V0H24L57 45V0H77V76H54L20 31V76Z" />
+        <path id="P" d="M0 76V0H60L72 12V43L60 55H21V76ZM21 17V38H47L51 34V21L47 17Z" />
+        <path
+          id="B"
+          d="M0 0H60L72 12V29L64 37L74 46V64L62 76H0ZM21 16V30H48L51 27V19L48 16ZM21 45V60H50L53 57V48L50 45Z"
+        />
+        <path id="L" d="M0 0H21V58H65V76H0Z" />
+        <path id="O" d="M15 0H62L77 15V61L62 76H15L0 61V15ZM26 17L21 22V54L26 59H51L56 54V22L51 17Z" />
+        <path id="D" d="M0 0H59L76 17V59L59 76H0ZM21 17V59H48L55 52V24L48 17Z" />
+        <path id="R" d="M0 76V0H61L73 12V40L61 52L78 76H53L38 53H21V76ZM21 17V36H48L52 32V21L48 17Z" />
+        <path id="G" d="M15 0H62L76 14V26H55V21L51 17H26L21 22V54L26 59H55V48H38V33H76V76H15L0 61V15Z" />
+        <linearGradient id="violet" x2="0" y2="1">
+          <stop stop-color="#e0ceff" />
+          <stop offset="1" stop-color="#ab78ff" />
+        </linearGradient>
+        <path id="arrow" d="M5 12H19M12 5L19 12L12 19" />
+        <path
+          id="mark"
+          d="M20 3H30L18 27H0L4 19H12ZM34 3H57L49 19H35L31 27H21ZM39 10L37 14H43L45 10Z"
+          fill-rule="evenodd"
+        />
+      </defs>
+    </svg>
+    <main>
+      <section id="home">
+        <div class="sky" aria-hidden="true">
+          <canvas id="stars"></canvas>
+          <div class="orbit"><div class="sun"></div></div>
+          <canvas id="terrain"></canvas>
+        </div>
+        <header>
+          <a href="#home" aria-label="Home"
+            ><svg class="logo" viewBox="0 0 57 30"><use href="#mark" /></svg
+          ></a>
+          <nav>
+            <a href="#about">About</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#experience">Experience</a
+            ><a href="#contact">Contact</a>
+          </nav>
+          <button id="sound" data-on="Sound on" data-off="Sound off" data-retry="Retry audio" aria-pressed="false">
+            <span class="bars"><i></i><i></i><i></i><i></i><i></i></span>Sound off
+          </button>
+        </header>
+        <div class="intro">
+          <div class="label">Software Engineer</div>
+          <h1 aria-label="Juan Pablo Darago">
+            <svg viewBox="0 0 733 164" fill-rule="evenodd" aria-hidden="true">
+              <g fill="#faf8ff">
+                <use href="#J" />
+                <use href="#U" x="77" />
+                <use href="#A" x="154" />
+                <use href="#N" x="242" />
+                <use href="#P" x="355" />
+                <use href="#A" x="420" />
+                <use href="#B" x="508" />
+                <use href="#L" x="590" />
+                <use href="#O" x="656" />
+              </g>
+              <g fill="url(#violet)" transform="translate(0 88)">
+                <use href="#D" />
+                <use href="#A" x="79" />
+                <use href="#R" x="167" />
+                <use href="#A" x="246" />
+                <use href="#G" x="333" />
+                <use href="#O" x="417" />
+              </g>
+            </svg>
+          </h1>
+          <p>
+            I build distributed systems and backend infrastructure. <br />After hours, I write kernels, shaders, and games.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects"
+              >View projects <svg class="down" viewBox="0 0 24 24"><use href="#arrow" /></svg
+            ></a>
+            <a href="https://github.com/jpdarago"
+              ><svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                <path
+                  d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.06c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.23-1.61-1.23-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.2 1.13-2.97-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.14a10.5 10.5 0 0 1 5.5 0c2.1-1.44 3.02-1.14 3.02-1.14.61 1.52.23 2.64.12 2.92a4.26 4.26 0 0 1 1.13 2.97c0 4.23-2.57 5.16-5.02 5.43.4.34.75 1.01.75 2.04v3.02c0 .3.2.64.76.53A11 11 0 0 0 12 1"
+                /></svg
+              >GitHub</a
+            >
+          </div>
+        </div>
+        <div class="hud">
+          <div class="location">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 10Q20 15 12 23Q4 15 4 10A8 8 0 1 1 20 10Z" />
+              <circle cx="12" cy="10" r="2.8" /></svg
+            >Buenos Aires, AR <time data-zone="ART"></time>
+          </div>
+          <div class="controls">
+            <span id="scene" data-scenes="[&quot;Neon Ridge&quot;,&quot;Ion Waves&quot;,&quot;Solar Echo&quot;]" aria-live="polite">01 / Neon Ridge</span>
+            <button aria-label="Previous scene" id="prev">‹</button
+            ><button aria-label="Next scene" id="next">›</button
+            ><button aria-label="Pause animation" id="pause" data-play="Play animation" data-pause="Pause animation">Ⅱ</button>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="content">
+        <div>
+          <div class="label">About</div>
+          <h2>Hi, I’m Juan Pablo.</h2>
+          <p>I’m a software engineer based in Buenos Aires, Argentina. I’m a staff engineer at Muun. Before that, I spent nine years at Google in Switzerland and Argentina.</p>
+          <p>I like making things that blend artistry, product sense, and precise engineering.</p>
+        </div>
+        <img src="me.webp" alt="Juan Pablo Darago" width="600" height="419" loading="lazy" />
+      </section>
+      <section class="content" id="interests">
+        <div class="label">Interests</div>
+        <h2>Beyond the code</h2>
+        <div class="gallery">
+          <figure>
+            <div class="stage">
+              <img src="bjj.webp" alt="A purple gi" width="512" height="512" loading="lazy">
+              <canvas data-model="bjj" aria-label="Rotate Brazilian jiu-jitsu model" hidden></canvas>
+            </div>
+            <figcaption><small>01 /</small>Brazilian jiu-jitsu</figcaption>
+          </figure>
+          <figure>
+            <div class="stage">
+              <img src="lifting.webp" alt="A loaded barbell" width="512" height="512" loading="lazy">
+              <canvas data-model="lifting" aria-label="Rotate Lifting model" hidden></canvas>
+            </div>
+            <figcaption><small>02 /</small>Lifting</figcaption>
+          </figure>
+          <figure>
+            <div class="stage">
+              <img src="bass.webp" alt="A four-string electric bass" width="900" height="900" loading="lazy">
+              <canvas data-model="bass" aria-label="Rotate Bass guitar model" hidden></canvas>
+            </div>
+            <figcaption><small>03 /</small>Bass guitar</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-footer">
+          <span id="rotate-help" hidden>Drag or use ← → to rotate</span>
+          <button class="track" data-play="▶ Play Overdrive" data-pause="Ⅱ Pause Overdrive" aria-pressed="false">▶ Play Overdrive</button>
+        </div>
+      </section>
+      <audio id="music" src="overdrive.mp3" loop preload="none"></audio>
+      <section class="content" id="projects">
+        <div class="label">Selected work</div>
+        <h2>Projects</h2>
+        <a class="row" href="https://github.com/jpdarago/juampi-os">
+          <small>x86-64 / Lua</small>
+          <div>
+            <h3>juampi-os</h3>
+            A hobby OS with a windowed desktop, a Lua shell running in ring 0, and a multicore ray tracer.
+          </div>
+        </a>
+        <a class="row" href="https://github.com/jpdarago/threedee2">
+          <small>C++ / OpenGL</small>
+          <div>
+            <h3>threedee2</h3>
+            A first-person dungeon crawler with stone corridors lit by a handheld torch and shader-driven flames.
+          </div>
+        </a>
+        <a class="row" href="https://github.com/jpdarago/bip39key">
+          <small>Rust</small>
+          <div>
+            <h3>bip39key</h3>
+            A command-line tool that derives OpenPGP, OpenSSH, and age keys from a BIP39 mnemonic.
+          </div>
+        </a>
+        <a class="row" href="https://github.com/jpdarago/lazysnap">
+          <small>Go</small>
+          <div>
+            <h3>lazysnap</h3>
+            A keyboard-driven terminal interface for browsing and managing Tarsnap backups.
+          </div>
+        </a>
+      </section>
+      <section class="content" id="experience">
+        <div class="label">Career &amp; education</div>
+        <h2>Experience</h2>
+        <div class="row">
+          <small>2024 – Present</small>
+          <div>
+            <h3>Muun · Staff Software Engineer</h3>
+            I build reliable backend infrastructure for financial applications.
+          </div>
+        </div>
+        <div class="row">
+          <small>2015 – 2024</small>
+          <div>
+            <h3>Google · Software Engineer to Staff</h3>
+            I worked on Google Shopping infrastructure and high-throughput distributed databases in C++.
+          </div>
+        </div>
+        <div class="row">
+          <small>2014</small>
+          <div>
+            <h3>Google · Engineering Intern</h3>
+            I built profiling tools and infrastructure in Go which started the research on <a href="https://doi.org/10.1145/2749469.2750392">Profiling a Warehouse-Scale Computer</a> (ISCA 2015).
+          </div>
+        </div>
+        <div class="row">
+          <small>2009 – 2015</small>
+          <div>
+            <h3>Universidad de Buenos Aires</h3>
+            B.Sc. and M.Sc. in Computer Science. I taught operating systems and graph algorithms, and wrote my thesis on parallelizing QM/MM calculations using CUDA, AVX, and OpenMP.
+          </div>
+        </div>
+      </section>
+      <section class="content" id="contact">
+        <div class="label">Contact</div>
+        <h2><a href="mailto:hello@jpdarago.com">hello@jpdarago.com ↗</a></h2>
+        <footer>
+          <a href="https://github.com/jpdarago">GitHub</a
+          ><a href="https://keybase.io/jpdarago">Keybase</a><a href="key.gpg" download>GPG key ↓</a
+          ><a href="#home">Back to top ↑</a>
+        </footer>
+      </section>
+    </main>
+  </body>
 </html>
-

@@ -1,0 +1,9 @@
+{
+  "name": "jpdarago-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch tools/server.js",
+    "check": "tsc --noEmit",
+    "build": "bun run check && bun tools/page.js && bun build src/interests.ts --target browser --format iife --outfile interests.js"
+  }
+}

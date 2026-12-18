@@ -1,0 +1,26 @@
+{
+  "overdrive.wav": {
+    "model": "fal-ai/stable-audio-25/text-to-audio",
+    "input": {
+      "prompt": "Instrumental darksynth, aggressive French electro and 1980s slasher horror score. 128 BPM, 4/4, F minor. Immediate pounding four-on-the-floor kick, huge gated snare, relentless syncopated distorted analog saw bass riff with octave jumps. A sinister high arpeggio pulses over stabbing brass synth chords. Crunchy palm-muted electric guitar doubles the bass. A short eerie organ breakdown halfway through, then a massive return of the opening riff with screaming harmonized synth lead. Tight punchy drums, wide stereo, clear low end. Continuous dance groove, loopable, no fade, no vocals.",
+      "seconds_total": 96,
+      "seed": 921610754
+    }
+  },
+  "bjj.glb": {
+    "model": "fal-ai/meshy/v6/text-to-3d",
+    "input": {
+      "mode": "full",
+      "target_polycount": 10000,
+      "prompt": "A neatly folded Brazilian jiu-jitsu gi tied around the waist with a knotted white training belt. Thick overlapping lapels, pearl weave fabric, folded sleeves tucked beneath, two short belt tails visible in front. Midnight violet cotton with lavender stitching and coral trim. Stylized low-poly collectible with crisp beveled edges. One isolated object, no person, lettering, logos, base or scenery."
+    }
+  },
+  "lifting.glb": {
+    "model": "fal-ai/meshy/v6/text-to-3d",
+    "input": {
+      "mode": "full",
+      "target_polycount": 10000,
+      "prompt": "A single horizontal Olympic barbell loaded symmetrically with two thick round bumper plates on each end and short chrome sleeves beyond the plates. Knurled steel center bar. Midnight violet plates with lavender rings and coral collars. Stylized low-poly collectible with crisp beveled edges. One isolated object, no person, lettering, logos, rack, base or scenery."
+    }
+  }
+}

@@ -1,0 +1,201 @@
+<!doctype html>
+<!-- Generated from src/index.html and src/content.yaml. Edit the YAML for copy. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{name}} · {{role}}</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 57 57%27%3E%3Cpath fill=%27%23bf99ff%27 fill-rule=%27evenodd%27 transform=%27translate(0 13)%27 d=%27M20 3H30L18 27H0L4 19H12ZM34 3H57L49 19H35L31 27H21ZM39 10L37 14H43L45 10Z%27/%3E%3C/svg%3E" />
+    <meta
+      name="description"
+      content="{{metaDescription}}"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="landscape.js"></script>
+    <script defer src="site.js"></script>
+    <script defer src="interests.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <path id="J" d="M48 0H69V62L55 76H13L0 63V42H21V55L25 59H44L48 55Z" />
+        <path id="U" d="M0 0H21V54L26 59H48L53 54V0H74V62L60 76H14L0 62Z" />
+        <path id="A" d="M0 76L27 0H57L84 76H62L57 61H27L22 76ZM32 45H52L42 15Z" />
+        <path id="N" d="M0 76V0H24L57 45V0H77V76H54L20 31V76Z" />
+        <path id="P" d="M0 76V0H60L72 12V43L60 55H21V76ZM21 17V38H47L51 34V21L47 17Z" />
+        <path
+          id="B"
+          d="M0 0H60L72 12V29L64 37L74 46V64L62 76H0ZM21 16V30H48L51 27V19L48 16ZM21 45V60H50L53 57V48L50 45Z"
+        />
+        <path id="L" d="M0 0H21V58H65V76H0Z" />
+        <path id="O" d="M15 0H62L77 15V61L62 76H15L0 61V15ZM26 17L21 22V54L26 59H51L56 54V22L51 17Z" />
+        <path id="D" d="M0 0H59L76 17V59L59 76H0ZM21 17V59H48L55 52V24L48 17Z" />
+        <path id="R" d="M0 76V0H61L73 12V40L61 52L78 76H53L38 53H21V76ZM21 17V36H48L52 32V21L48 17Z" />
+        <path id="G" d="M15 0H62L76 14V26H55V21L51 17H26L21 22V54L26 59H55V48H38V33H76V76H15L0 61V15Z" />
+        <linearGradient id="violet" x2="0" y2="1">
+          <stop stop-color="#e0ceff" />
+          <stop offset="1" stop-color="#ab78ff" />
+        </linearGradient>
+        <path id="arrow" d="M5 12H19M12 5L19 12L12 19" />
+        <path
+          id="mark"
+          d="M20 3H30L18 27H0L4 19H12ZM34 3H57L49 19H35L31 27H21ZM39 10L37 14H43L45 10Z"
+          fill-rule="evenodd"
+        />
+      </defs>
+    </svg>
+    <main>
+      <section id="home">
+        <div class="sky" aria-hidden="true">
+          <canvas id="stars"></canvas>
+          <div class="orbit"><div class="sun"></div></div>
+          <canvas id="terrain"></canvas>
+        </div>
+        <header>
+          <a href="#home" aria-label="{{home.label}}"
+            ><svg class="logo" viewBox="0 0 57 30"><use href="#mark" /></svg
+          ></a>
+          <nav>
+            <a href="#about">{{about.label}}</a><a href="#interests">{{interests.label}}</a><a href="#projects">{{projects.title}}</a><a href="#experience">{{experience.title}}</a
+            ><a href="#contact">{{contact.label}}</a>
+          </nav>
+          <button id="sound" data-on="{{audio.enabled}}" data-off="{{audio.disabled}}" data-retry="{{audio.retry}}" aria-pressed="false">
+            <span class="bars"><i></i><i></i><i></i><i></i><i></i></span>{{audio.disabled}}
+          </button>
+        </header>
+        <div class="intro">
+          <div class="label">{{role}}</div>
+          <h1 aria-label="{{name}}">
+            <svg viewBox="0 0 733 164" fill-rule="evenodd" aria-hidden="true">
+              <g fill="#faf8ff">
+                <use href="#J" />
+                <use href="#U" x="77" />
+                <use href="#A" x="154" />
+                <use href="#N" x="242" />
+                <use href="#P" x="355" />
+                <use href="#A" x="420" />
+                <use href="#B" x="508" />
+                <use href="#L" x="590" />
+                <use href="#O" x="656" />
+              </g>
+              <g fill="url(#violet)" transform="translate(0 88)">
+                <use href="#D" />
+                <use href="#A" x="79" />
+                <use href="#R" x="167" />
+                <use href="#A" x="246" />
+                <use href="#G" x="333" />
+                <use href="#O" x="417" />
+              </g>
+            </svg>
+          </h1>
+          <p>
+            {{home.intro}} <br />{{home.afterHours}}
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects"
+              >{{home.projects}} <svg class="down" viewBox="0 0 24 24"><use href="#arrow" /></svg
+            ></a>
+            <a href="{{contact.githubUrl}}"
+              ><svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                <path
+                  d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.06c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.23-1.61-1.23-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.2 1.13-2.97-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.14a10.5 10.5 0 0 1 5.5 0c2.1-1.44 3.02-1.14 3.02-1.14.61 1.52.23 2.64.12 2.92a4.26 4.26 0 0 1 1.13 2.97c0 4.23-2.57 5.16-5.02 5.43.4.34.75 1.01.75 2.04v3.02c0 .3.2.64.76.53A11 11 0 0 0 12 1"
+                /></svg
+              >{{contact.github}}</a
+            >
+          </div>
+        </div>
+        <div class="hud">
+          <div class="location">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 10Q20 15 12 23Q4 15 4 10A8 8 0 1 1 20 10Z" />
+              <circle cx="12" cy="10" r="2.8" /></svg
+            >{{home.location}} <time data-zone="{{home.timezone}}"></time>
+          </div>
+          <div class="controls">
+            <span id="scene" data-scenes="{{animation.sceneNames}}" aria-live="polite">01 / {{animation.scenes.0}}</span>
+            <button aria-label="{{animation.previous}}" id="prev">‹</button
+            ><button aria-label="{{animation.next}}" id="next">›</button
+            ><button aria-label="{{animation.pause}}" id="pause" data-play="{{animation.play}}" data-pause="{{animation.pause}}">Ⅱ</button>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="content">
+        <div>
+          <div class="label">{{about.label}}</div>
+          <h2>{{about.title}}</h2>
+          {{#about.paragraphs}}
+          <p>{{text}}</p>
+          {{/about.paragraphs}}
+        </div>
+        <img src="me.webp" alt="{{name}}" width="600" height="419" loading="lazy" />
+      </section>
+      <section class="content" id="interests">
+        <div class="label">{{interests.label}}</div>
+        <h2>{{interests.title}}</h2>
+        <div class="gallery">
+          <figure>
+            <div class="stage">
+              <img src="bjj.webp" alt="{{interests.bjj.alt}}" width="512" height="512" loading="lazy">
+              <canvas data-model="bjj" aria-label="{{interests.bjj.rotate}}" hidden></canvas>
+            </div>
+            <figcaption><small>01 /</small>{{interests.bjj.name}}</figcaption>
+          </figure>
+          <figure>
+            <div class="stage">
+              <img src="lifting.webp" alt="{{interests.lifting.alt}}" width="512" height="512" loading="lazy">
+              <canvas data-model="lifting" aria-label="{{interests.lifting.rotate}}" hidden></canvas>
+            </div>
+            <figcaption><small>02 /</small>{{interests.lifting.name}}</figcaption>
+          </figure>
+          <figure>
+            <div class="stage">
+              <img src="bass.webp" alt="{{interests.bass.alt}}" width="900" height="900" loading="lazy">
+              <canvas data-model="bass" aria-label="{{interests.bass.rotate}}" hidden></canvas>
+            </div>
+            <figcaption><small>03 /</small>{{interests.bass.name}}</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-footer">
+          <span id="rotate-help" hidden>{{interests.help}}</span>
+          <button class="track" data-play="▶ {{audio.play}}" data-pause="Ⅱ {{audio.pause}}" aria-pressed="false">▶ {{audio.play}}</button>
+        </div>
+      </section>
+      <audio id="music" src="overdrive.mp3" loop preload="none"></audio>
+      <section class="content" id="projects">
+        <div class="label">{{projects.label}}</div>
+        <h2>{{projects.title}}</h2>
+        {{#projects.items}}
+        <a class="row" href="{{url}}">
+          <small>{{tech}}</small>
+          <div>
+            <h3>{{name}}</h3>
+            {{description}}
+          </div>
+        </a>
+        {{/projects.items}}
+      </section>
+      <section class="content" id="experience">
+        <div class="label">{{experience.label}}</div>
+        <h2>{{experience.title}}</h2>
+        {{#experience.items}}
+        <div class="row">
+          <small>{{dates}}</small>
+          <div>
+            <h3>{{title}}</h3>
+            {{description}}
+          </div>
+        </div>
+        {{/experience.items}}
+      </section>
+      <section class="content" id="contact">
+        <div class="label">{{contact.label}}</div>
+        <h2><a href="mailto:{{contact.email}}">{{contact.email}} ↗</a></h2>
+        <footer>
+          <a href="{{contact.githubUrl}}">{{contact.github}}</a
+          ><a href="{{contact.keybaseUrl}}">{{contact.keybase}}</a><a href="key.gpg" download>{{contact.key}} ↓</a
+          ><a href="#home">{{contact.top}} ↑</a>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
